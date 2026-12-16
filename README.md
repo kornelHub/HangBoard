@@ -40,7 +40,7 @@ The most recent entry is the **anchor for all load %** below. Tindeq (see bottom
 | 27.05.2026 | +15 | 20.4% | Old PR — was Block 2 anchor |
 | 06.07.2026 | +18 (est.) | 24.5% | Mid-block re-anchor estimate — superseded by the tested PR below. |
 | 05.08.2026 | +20 | 27.2% | **Current anchor — new tested PR.** Fresh test after 1 week rest; held +20 for clean 7s, attempted +22 and failed. Anchor for Block 3. |
-|  |  |  |  |
+| 27.11.2026 | +20 | 27.2% | **Re-confirmed post-trip — Block 4 anchor.** Tested the day after a coach session (first max session back), so treat as a *floor*, not a fresh number. Held +20 clean 7s. Matches the 05.08 PR. %BW assumes BW 73.5 — update if bodyweight changed post-trip. |
 
 ### 25 mm Tindeq Upper Pull Log
 
@@ -140,3 +140,56 @@ The **Cue** column is the prescription (what the session is *meant* to be). The 
 **Re-test week (W7):** 1 week rest with a light primer ~48h out (this worked well before the +20 test), then attempt new 1RM (7s) on 20 mm + Tindeq pull on 25 mm. Add a new row to both the peak log and the Tindeq log — the newest peak-log row auto-becomes the next block's anchor.
 
 **Progression note:** working sets climb 69 → 75 → 81% → (deload) → 88 → 94% of +20, ending with a PR attempt. If any week comes in ≥2 RPE under target (like +12 did last block), hold that session and bump the remaining loads — you re-anchored up mid-block once already and it worked.
+
+---
+
+## Block 4 — Winter Arc (starts post-trip)
+
+Off-season, full training capacity. Weekly schedule:
+
+| Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+|-----|-----|-----|-----|-----|-----|-----|
+| Volume climb | Rest | Climb (coach) | Rest | Moonboard / Kilter | Rest | **Max Hangs + Open drag**, then boulder |
+
+**One hangboard session a week — Sunday.** Repeaters were dropped: **Monday volume** already trains forearm capacity (the quality repeaters gave), and **Friday moonboard/kilter** already trains hard pulling on small holds. A repeaters day would be a third high-finger-load day with no new stimulus. One max-hang session + board climbing is a full finger-strength week.
+
+- **Sunday — Max Hangs (half crimp) + Open-Hand drag (2nd progression), done first, before bouldering.** Crimp max first (freshest), then loaded open hangs. Strength before volume.
+- **Spacing watch:** Fri board → Sun hangs is ~40–48h (Sat rest between). Do the hangs fresh-first; if they feel weak, that's board fatigue carrying over — log it, don't blindly drop load.
+
+**Open hand is now a real progression,** not rehab — demonstrated +10 kg 3-finger drag on 20 mm, fully pain-free. But the **2-finger middle+ring pair** (old strain site, still the lagging left side) stays **off the max list** this block; 3-finger drag already loads those fingers in a safer distribution. Bias the left on every open set (see note under the table).
+
+**Crimp anchor confirmed: +20 kg** (tested 27.11.2026 — day after climbing, so a *floor*, not a fresh number; see peak log). The crimp column below is already built as % of +20, so those loads stand as written. If any week lands ≥2 RPE under target, hold that session and bump the remaining loads — you've re-anchored up mid-block before and it worked.
+
+**Open-hand anchor confirmed: +12.5 kg** 3-finger drag (tested 28.11.2026). The open column below is built as % of +12.5 and peaks at **90% (+11.25)** — kept off 100% on purpose, since it's the secondary, formerly-strained grip and it's done *after* crimp max. Still outstanding (nice-to-have, not blocking): per-hand Tindeq and today's bodyweight.
+
+### Pre-block test (fresh — rest day first, after the trip + rest)
+
+1. **20 mm half-crimp max hang, 7 s** → crimp anchor (your +20 is ~2.5 months stale).
+2. **20 mm 3-finger drag (open) max hang, 7 s** → open-hand anchor (NEW — you showed +10 pain-free; find the real 1RM to set the open progression).
+3. **Tindeq 25 mm, each hand separately:** 4-half-crimp, 3-open drag, 2-open-middle → imbalance KPI. Your 14.08 numbers were a *tired floor* — get a fresh one. Watch **left 3-open** and **left 2-open-middle** ratios, not combined.
+4. **Bodyweight.**
+
+### Hangboard table
+
+| Week | Day | Session | Edge | Sets | Reps / Hold | Added Load (kg) | % of Max | Target RPE | Done | Cue | Session Log |
+|------|-----|---------|------|------|-------------|-----------------|----------|------------|------|-----|-------------|
+| 1 | Sun | Max Hang | 20 mm | 5 | 7s | +13.75 | 69% | 7/10 | ✅ | Working-intensity re-entry |  |
+| 1 | Sun | Open Hang (3-fdrag) | 20 mm | 3 | 7s | +7.5 | 60% | 6.5/10 | ✅ | 2nd progression, done after crimp max |  |
+| 2 | Sun | Max Hang | 20 mm | 5 | 7s | +15 | 75% | 7.5/10 | ✅ | +1.25 kg, sets held | easy and cleanly |
+| 2 | Sun | Open Hang (3-fdrag) | 20 mm | 3 | 7s | +10 | 70% | 7/10 | ✅ | +1.25 kg |  |
+| 3 | Sun | Max Hang | 20 mm | 5 | 7s | +16.25 | 81% | 8/10 | ✅ | +1.25 kg, sets held |  |
+| 3 | Sun | Open Hang (3-fdrag) | 20 mm | 3 | 7s | +10 | 80% | 7.5/10 | ✅ | +1.25 kg |  |
+| 4 | Sun | Max Hang | 20 mm | 4 | 7s | +11.25 | 56% | 6/10 |  | **DELOAD** — drop load + 1 set |  |
+| 4 | Sun | Open Hang (3-fdrag) | 20 mm | 2 | 7s | +6.25 | 50% | 5.5/10 |  | **DELOAD** |  |
+| 5 | Sun | Max Hang | 20 mm | 5 | 7s | +17.5 | 88% | 8.5/10 |  | Post-deload push |  |
+| 5 | Sun | Open Hang (3-fdrag) | 20 mm | 3 | 7s | +10 | 80% | 7.5/10 |  | Hold load, chase quality |  |
+| 6 | Sun | Max Hang | 20 mm | 3 | 7s | +18.75 | 94% | 9/10 |  | **PEAK** — low volume. Optional top single @ +20 → +21.25 (PR attempt) if sets felt strong |  |
+| 6 | Sun | Open Hang (3-fdrag) | 20 mm | 3 | 7s | +11.25 | 90% | 8/10 |  | Top open-hand effort — if the crimp PR single went hard, cut this to 2 sets |  |
+
+**Rest between sets** — Max / Open hangs: 2.5–3 min.
+
+**Left-side bias (open hangs):** do the prescribed sets bilaterally, then add **1 extra LEFT-only set** (foot- or pulley-assisted down to ~BW) to close the L/R gap. This is the only grip where the left lags — don't bias the crimp.
+
+**Rules:** all holds 7 s; crimp progression is weight + sets only. Loads plate-achievable (1.25 kg steps). Any tendon sensation lingering >24h after an open session → drop the next open load 1.25 kg and don't progress that week. The % column is the real prescription (anchors: crimp +20, open +12.5).
+
+**Re-test week (W7):** 1 week rest + a light primer ~48h out, then new 1RM (7s) on 20 mm crimp AND 20 mm 3-finger drag, plus the full per-hand Tindeq battery. Add rows to the peak log, the Tindeq log, and start a 3-finger-drag peak log — newest rows auto-anchor the next block.
