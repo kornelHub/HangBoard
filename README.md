@@ -1,31 +1,8 @@
 # 6-Week Hangboard Plan (Repeaters + Max Hangs)
 
-## Weekly Schedule
-
-Mon climbing was dropped to free recovery budget for a second structured hangboard session. Fingers are the limiter for the current grade (see "Why two finger sessions" below), so the week now prioritizes hangboard quality over climbing volume. Friday can be wall or rock — placement of the hangboard sessions does not change either way.
-
-| Mon | Tue | Wed | Thu | Fri | Sat | Sun |
-|-----|-----|-----|-----|-----|-----|-----|
-| Rest | **Max Hangs** (AM) | Wall training (PM) — bias to limit bouldering on small holds | **Repeaters** (late PM) | Wall / Rock (PM–evening) | Rest | Rock climbing (full day) |
-
-### Hangboard sessions
-
-| Session | Day | Edge | Protocol |
-|---------|-----|------|----------|
-| Max Hangs | Tuesday AM | 20 mm | 7s hang per set |
-| Repeaters | Thursday late PM | 20 mm | 7s hang : 3s rest × 6 reps = 1 set |
-
 **Rest between sets**
 - Repeaters → 2–2.5 min
 - Max Hangs → 2.5–3 min
-
-### Why this works
-
-- **Tue AM max hangs** — Mon is a full rest day (Sun rock leaves fingers fried for ~24h), so Tue is the first day fingers are actually fresh. ~36h since Sun rock, ~32h before Wed wall. Cleanest possible window for max-CNS work.
-- **Thu late PM repeaters** — ~24h after Wed wall (fingers recovered enough for sub-max work; Thu morning would only be ~12h after wall, which is too tight even at 60–70%) and ~22h before Fri training. Sub-max load means Fri quality is not meaningfully compromised.
-- **Wed wall biased to limit bouldering on small holds (8–14 mm crimps).** With Mon climbing gone, Wed is the main indoor session — make it finger-specific rather than volume-based. This pairs well with Tue max hangs (similar CNS profile) and adds another finger-strength stimulus that doesn't show up on a hangboard.
-- **Sat rest is non-negotiable.** Sun rock is the performance day; it gets ≥48h since the last hangboard session and a full rest day immediately before.
-- **Friday rock vs wall** doesn't move the hangboard placement. Only the total weekly finger load shifts (wall = controlled, rock = variable).
 
 ## Baseline & Load References
 
@@ -83,7 +60,7 @@ Rules of thumb for this period:
 
 ---
 
-## Block 1 — Previous Period (archived)
+## Block 1 (archived)
 
 | Week | Day | Session | Edge | Sets | Reps / Hold | Added Load (kg) | % of Max | Target RPE | Done | Cue | Session Log |
 |------|-----|---------|------|------|-------------|-----------------|----------|------------|------|-----|-------------|
@@ -97,7 +74,7 @@ Rules of thumb for this period:
 | 4 | Thu | Repeaters | 20 mm | 3 | 6×(7:3) | BW | — | 5/10 | ❌ | **DELOAD** — drop 1 set |  |
 | — | — | — | — | — | — | — | — | — | — | Block stopped after deload — small open-hand tendon strain | Resumed as Block 2 |
 
-## Block 2 — Previous Period (archived, post-strain re-entry)
+## Block 2 (archived, post-strain re-entry)
 
 Anchored to peak added = **+18 kg (estimate)** on 20 mm after W3 re-anchor — +12 floated at ~6/10 on *tired* fingers, so the old +15 was stale. W5–W6 loads were pushed up accordingly (marked `(!)` — see note under the table). The +18 is an estimate: **confirm it at the W7 re-test before treating it as a real PR.** All hangs 20 mm half-crimp, no thumb; hold stays 7s throughout (progression is weight + sets only).
 
@@ -122,7 +99,7 @@ The **Cue** column is the prescription (what the session is *meant* to be). The 
 
 ---
 
-## Current Period Progress — Block 3
+## Block 3 (archived)
 
 Anchored to **tested PR = +20 kg** on 20 mm (05.08.2026 — held +20 clean 7s, failed +22). This is the first block trained fully healthy (no strain re-entry), so W1 starts at real working intensity (~70%) rather than the ultra-cautious ramp of Block 2. All hangs 20 mm half-crimp, no thumb; hold stays 7s throughout — progression is weight + sets only. All loads are plate-achievable (multiples of 1.25 kg).
 
