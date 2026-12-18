@@ -156,8 +156,8 @@ Off-season, full training capacity. Weekly schedule:
 | 2 | Sun | Open Hang (3-fdrag) | 20 mm | 3 | 7s | +10 | 70% | 7/10 | ✅ | +1.25 kg |  |
 | 3 | Sun | Max Hang | 20 mm | 5 | 7s | +16.25 | 81% | 8/10 | ✅ | +1.25 kg, sets held |  |
 | 3 | Sun | Open Hang (3-fdrag) | 20 mm | 3 | 7s | +10 | 80% | 7.5/10 | ✅ | +1.25 kg |  |
-| 4 | Sun | Max Hang | 20 mm | 4 | 7s | +11.25 | 56% | 6/10 |  | **DELOAD** — drop load + 1 set |  |
-| 4 | Sun | Open Hang (3-fdrag) | 20 mm | 2 | 7s | +6.25 | 50% | 5.5/10 |  | **DELOAD** |  |
+| 4 | Sun | Max Hang | 20 mm | 4 | 7s | +11.25 | 56% | 6/10 | ✅ | **DELOAD** — drop load + 1 set |  |
+| 4 | Sun | Open Hang (3-fdrag) | 20 mm | 2 | 7s | +6.25 | 50% | 5.5/10 | ✅ | **DELOAD** |  |
 | 5 | Sun | Max Hang | 20 mm | 5 | 7s | +17.5 | 88% | 8.5/10 |  | Post-deload push |  |
 | 5 | Sun | Open Hang (3-fdrag) | 20 mm | 3 | 7s | +10 | 80% | 7.5/10 |  | Hold load, chase quality |  |
 | 6 | Sun | Max Hang | 20 mm | 3 | 7s | +18.75 | 94% | 9/10 |  | **PEAK** — low volume. Optional top single @ +20 → +21.25 (PR attempt) if sets felt strong |  |
